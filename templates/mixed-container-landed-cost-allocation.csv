@@ -1,0 +1,5 @@
+SKU,Product Name,HS Code,Qty,Unit FOB USD,Total FOB USD,Duty Rate %,Duty Amount USD,Unit Weight kg,Total Weight kg,Unit CBM,Total CBM,Ocean Freight Share (by CBM) USD,Customs & Port Share (by FOB) USD,Total Landed Cost USD,Unit Landed Cost USD,Retail Price USD,Gross Margin %
+MUG-CER-12,12oz Ceramic Coffee Mug (Case Pack),6912.00.44,1200,1.85,2220.00,18.0,399.60,0.42,504.0,0.0035,4.20,758.82,118.40,3496.82,2.91,14.00,79.2
+GRIND-BURR-01,Stainless Conical Burr Grinder,8509.40.00,400,16.50,6600.00,25.0,1650.00,0.95,380.0,0.0045,1.80,325.21,352.00,8927.21,22.32,68.00,67.2
+KETTLE-GOOS-02,Electric Gooseneck Pour-Over Kettle,8516.71.00,300,19.20,5760.00,25.0,1440.00,1.15,345.0,0.0082,2.46,444.45,307.20,7951.65,26.51,79.00,66.4
+SCALE-ESP-04,Pocket Espresso Timer Scale,8423.10.00,800,6.40,5120.00,7.5,384.00,0.18,144.0,0.0008,0.64,115.63,273.07,5892.70,7.37,29.00,74.6
