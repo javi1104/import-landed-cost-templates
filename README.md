@@ -47,6 +47,13 @@ If you want to run quick container scenarios without setting up spreadsheet form
 - [CBM Ocean Freight Allocation Calculator](https://landedpo.com/tools/cbm-ocean-freight-allocation-calculator)
 - [Import Tariff & Gross Margin Simulator](https://landedpo.com/tools/import-tariff-margin-calculator)
 
+## Shopify Stocky Migration & 1-Click Cost per Item Sync
+
+If you sell on Shopify, are migrating off Stocky, and prefer not to upload CSV files after every shipment:
+
+- [TrueCost PO on Shopify App Store](https://apps.shopify.com/truecost-po): Embedded Shopify app ($19/mo flat, 7-day free trial) with 1-click Stocky CSV import, mixed freight and tariff allocation (by CBM, weight, FOB value, or quantity), 1-click writeback of latest or weighted-average landed cost to Variant `Cost per item`, and 1-click undo.
+- [Shopify Stocky Landed Cost Alternative Comparison](https://landedpo.com/compare/shopify-stocky-alternative): Side-by-side breakdown of Shopify Native Admin POs ($0), TrueCost PO ($19/mo), multi-channel LandedPO Web ($49/mo), Stockie, EasyScan, and Cin7 Core.
+
 ## License
 
 MIT
